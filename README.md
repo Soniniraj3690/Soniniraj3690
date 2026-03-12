@@ -1,4 +1,5 @@
-👋 Hey, I'm Niraj Soni
+👋 Hi, I'm Niraj Soni
+-
 
 💻 Full Stack Developer | React Enthusiast 
 
